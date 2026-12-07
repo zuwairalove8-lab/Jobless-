@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CareerPilot</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_jobs">Jobs</string>
+    <string name="nav_browser">Browser</string>
+    <string name="nav_automations">Flows</string>
+    <string name="nav_memory">Memory</string>
+</resources>
